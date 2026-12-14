@@ -1,0 +1,33 @@
+{
+  "name": "claribill",
+  "owner": {
+    "name": "AdSimple GmbH",
+    "email": "office@adsimple.at"
+  },
+  "metadata": {
+    "description": "Claribill-Plugin der AdSimple GmbH für Claude Code",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "claribill",
+      "source": "./plugins/claribill",
+      "description": "Find existing customers and products, read visible invoices and credit notes, and create safe invoice drafts in Claribill.",
+      "version": "0.2.0",
+      "author": {
+        "name": "AdSimple GmbH",
+        "email": "office@adsimple.at",
+        "url": "https://www.adsimple.at/"
+      },
+      "homepage": "https://www.claribill.com/docs/claude-plugin",
+      "category": "finance",
+      "keywords": [
+        "invoicing",
+        "rechnung",
+        "billing",
+        "austria",
+        "germany"
+      ]
+    }
+  ]
+}

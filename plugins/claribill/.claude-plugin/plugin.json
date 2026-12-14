@@ -1,0 +1,26 @@
+{
+  "name": "claribill",
+  "displayName": "Claribill",
+  "version": "0.2.0",
+  "description": "Find existing customers and products, read visible invoices and credit notes, and create safe invoice drafts in Claribill.",
+  "author": {
+    "name": "AdSimple GmbH",
+    "email": "office@adsimple.at",
+    "url": "https://www.adsimple.at/"
+  },
+  "homepage": "https://www.claribill.com/docs/claude-plugin",
+  "license": "UNLICENSED",
+  "keywords": ["invoicing", "rechnung", "billing", "austria", "germany"],
+  "icon": "./assets/directory-icon.png",
+  "documentationUrl": "https://www.claribill.com/docs/claude-plugin",
+  "supportUrl": "https://www.claribill.com/support",
+  "privacyPolicyUrl": "https://www.claribill.com/datenschutz",
+  "termsOfServiceUrl": "https://www.claribill.com/agb",
+  "skills": "./skills/",
+  "mcpServers": {
+    "claribill": {
+      "type": "http",
+      "url": "https://www.claribill.com/api/mcp"
+    }
+  }
+}
